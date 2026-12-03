@@ -66,6 +66,7 @@ function renderRecipeDetail(item) {
   document.title = `${item.name} | Food Menu`;
   document.querySelector("#recipe-breadcrumb").textContent = item.name;
   renderRecipeReviews();
+  loadRelatedRecipes(item);
 }
 
 async function loadRecipeDetail() {
@@ -86,3 +87,13 @@ window.addEventListener("storage", event => {
   if (event.key === FOOD_CONFIG.REVIEW_KEYS[detailKind] && document.querySelector("#recipe-reviews")) renderRecipeReviews();
 });
 loadRecipeDetail();
+
+// Phần liên quan có lỗi riêng, không xóa nội dung chi tiết đã tải.
+async function loadRelatedRecipes(item) {
+  const box=document.getElementById('related-recipes');box.textContent='Đang tải công thức liên quan...';
+  try {
+    const recipes=await FoodAPI.related(item);
+    box.replaceChildren(...recipes.map(createRecipeCard));
+    if(!recipes.length)box.textContent='Chưa có công thức liên quan.';
+  }catch(error){showRecipeError(box,error,()=>loadRelatedRecipes(item));}
+}
