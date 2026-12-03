@@ -1,0 +1,122 @@
+[
+  {
+    "id": "menu-1",
+    "kind": "meal",
+    "name": "Phở Bò",
+    "price": 55000,
+    "image": "assets/images/phobo.webp",
+    "description": "Nước dùng đậm đà, thịt bò mềm."
+  },
+  {
+    "id": "menu-2",
+    "kind": "meal",
+    "name": "Cơm Gà",
+    "price": 59000,
+    "image": "assets/images/comga1.webp",
+    "description": "Gà chiên giòn, cơm thơm."
+  },
+  {
+    "id": "menu-3",
+    "kind": "meal",
+    "name": "Mì Xào Hải Sản",
+    "price": 65000,
+    "image": "assets/images/mixao.webp",
+    "description": "Tôm, mực và rau tươi."
+  },
+  {
+    "id": "menu-4",
+    "kind": "meal",
+    "name": "Bún Bò Huế",
+    "price": 50000,
+    "image": "assets/images/bunbo.jpg",
+    "description": "Hương vị cay thơm đặc trưng."
+  },
+  {
+    "id": "menu-5",
+    "kind": "meal",
+    "name": "Khoai Tây Chiên",
+    "price": 30000,
+    "image": "assets/images/khoaitaychien.jpg",
+    "description": "Giòn ngon, hấp dẫn."
+  },
+  {
+    "id": "menu-6",
+    "kind": "meal",
+    "name": "Pizza",
+    "price": 99000,
+    "image": "assets/images/pizza.jpg",
+    "description": "Phô mai béo thơm."
+  },
+  {
+    "id": "menu-7",
+    "kind": "drink",
+    "name": "Trà Sữa",
+    "price": 35000,
+    "image": "assets/images/tra_sua.jpg",
+    "description": "Trà sữa truyền thống thơm ngon."
+  },
+  {
+    "id": "menu-8",
+    "kind": "drink",
+    "name": "Cà Phê",
+    "price": 30000,
+    "image": "assets/images/caphe.png",
+    "description": "Cà phê nguyên chất đậm vị."
+  },
+  {
+    "id": "menu-9",
+    "kind": "drink",
+    "name": "Nước Cam",
+    "price": 28000,
+    "image": "assets/images/nuocepcam2.jpg",
+    "description": "Cam tươi nguyên chất."
+  },
+  {
+    "id": "menu-10",
+    "kind": "drink",
+    "name": "Sinh Tố Xoài",
+    "price": 40000,
+    "image": "assets/images/nuocepxoai.jpg",
+    "description": "Xoài chín thơm ngon."
+  },
+  {
+    "id": "menu-11",
+    "kind": "drink",
+    "name": "Trà Sen Vàng",
+    "price": 39000,
+    "image": "assets/images/trasenvang.webp",
+    "description": "Thơm mát, dễ uống."
+  },
+  {
+    "id": "menu-12",
+    "kind": "drink",
+    "name": "Coca Cola",
+    "price": 20000,
+    "image": "assets/images/coca.jpg",
+    "description": "Mát lạnh, sảng khoái."
+  },
+  {
+    "id": "menu-13",
+    "kind": "vegetarian",
+    "name": "Salad rau củ",
+    "price": 35000,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800",
+    "description": "Rau củ tươi ngon, thanh mát."
+  },
+  {
+    "id": "menu-14",
+    "kind": "vegetarian",
+    "name": "Canh rau củ",
+    "price": 25000,
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?w=800",
+    "description": "Món canh nhẹ nhàng và bổ dưỡng."
+  },
+  {
+    "id": "menu-15",
+    "kind": "vegetarian",
+    "name": "Cơm chay",
+    "price": 30000,
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800",
+    "description": "Bữa ăn chay đơn giản và hấp dẫn."
+  }
+]
